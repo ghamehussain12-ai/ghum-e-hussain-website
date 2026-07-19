@@ -8,12 +8,12 @@ const WHATSAPP_URL = "https://wa.me/923289433248";
 const WHATSAPP_NUMBER = "+92 328 9433248";
 
 const VIDEOS = [
-  { id: "dQw4w9WgXcQ", title: "Azadari Majlis — Muharram 2025" },
-  { id: "9bZkp7q19f0", title: "Sangat Program — Sham e Ghariban" },
-  { id: "kJQP7kiw5Fk", title: "Matamdari — 10 Muharram" },
-  { id: "RgKAFK5djSk", title: "Shab e Ashura Majlis" },
-  { id: "fRh_vgS2dFE", title: "Safar Majlis Recording" },
-  { id: "L_jWHffIx5E", title: "Aza e Hussain A.S Special" },
+  { id: "XNBq2qlIevo", title: "Takni Aan Teriyan Rahwan Ghar Aaja Veerna — Salar Shiri Butt | Safar Ki Pehli Jumerat Noha" },
+  { id: "r4y2LmwHl8g", title: "Haye Zainab Veer Di Maut Diyaan — Noha Khwan Party Nawab Karbala | 1 Safar Mukammal Purse" },
+  { id: "jYjQJl1oc64", title: "Sajjad Di Akhiyan Wich Dard Aan Di Dastan Ae — Salar Mudassir Shah | Sangat Haram Bibi Pak Daman" },
+  { id: "P6ZROq82mjI", title: "Ik Abbas Nu Nau Lakh Ne Mil Kar Mara — 29 Muharram Matam 2026 | Sangat QBH" },
+  { id: "UJyWEZTErys", title: "25 Muharram | Ya Hussain Alvida — Sangat Sarkar e Abbas Bawa Tare Shah" },
+  { id: "9LwIgkO-KXs", title: "Sham Di Sham Ae Bhenan Nu Nai Bhulni — Qamar Bani Hashim Matam | 26 Muharram 2026" },
 ];
 
 export default function Home() {
