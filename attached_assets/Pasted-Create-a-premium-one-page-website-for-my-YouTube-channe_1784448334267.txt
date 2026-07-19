@@ -1,0 +1,155 @@
+Create a premium one-page website for my YouTube channel called "Ghum E Hussain A.S."
+
+Use the uploaded logo and banner as the website branding.
+
+The website should have a premium Islamic-inspired design with a black background, dark gray sections, red highlights, and elegant gold accents. The style should be modern, clean, and respectful.
+
+The website is dedicated to Matamdari, Sangat, Majlis, Azadari, Muharram, and Safar videos.
+
+========================
+HOMEPAGE
+========================
+
+Create a full-screen hero section using my uploaded banner as the background.
+
+Place my logo in the center.
+
+Display the title:
+
+GHUM E HUSSAIN A.S
+
+Below it display:
+
+Matamdari • Sangat • Majlis • Azadari Videos
+
+Create two large buttons.
+
+Button 1:
+Watch on YouTube
+
+Button 2:
+Contact on WhatsApp
+
+The YouTube button should allow me to paste my channel link later.
+
+The WhatsApp button should allow me to paste my phone number later.
+
+Add a smooth scroll indicator.
+
+========================
+FEATURED VIDEOS
+========================
+
+Create a beautiful section called
+
+Featured Videos
+
+Display six embedded YouTube videos in a responsive grid.
+
+Each video should have:
+
+• Thumbnail
+• Title
+• Watch button
+
+The video links should be easy to replace.
+
+========================
+ABOUT
+========================
+
+Title:
+
+About Ghum E Hussain A.S
+
+Text:
+
+Ghum E Hussain A.S is dedicated to recording and sharing Matamdari, Sangat, Majlis, and Azadari programs. Our mission is to preserve these moments and make them accessible to viewers around the world through high-quality video recordings.
+
+========================
+CONTACT
+========================
+
+Create a modern contact card.
+
+Display
+
+Channel Logo
+
+WhatsApp Button
+
+YouTube Button
+
+The phone number and YouTube link should be editable from one configuration file.
+
+========================
+FOOTER
+========================
+
+Black footer.
+
+Display:
+
+© 2026 Ghum E Hussain A.S
+
+All Rights Reserved.
+
+========================
+DESIGN
+========================
+
+Premium animations
+
+Glassmorphism cards
+
+Rounded corners
+
+Beautiful shadows
+
+Professional typography
+
+Responsive design
+
+Sticky navigation
+
+Smooth scrolling
+
+Hover animations
+
+Loading animation
+
+Image optimization
+
+SEO optimized
+
+Fast loading
+
+Dark mode
+
+========================
+TECHNOLOGY
+========================
+
+Use HTML, CSS and JavaScript only.
+
+Organize the project into:
+
+index.html
+
+style.css
+
+script.js
+
+config.js
+
+In config.js create variables like:
+
+youtubeChannel
+
+whatsappNumber
+
+featuredVideos
+
+Changing these values should automatically update the website.
+
+The final result should look like a professional YouTube creator website.

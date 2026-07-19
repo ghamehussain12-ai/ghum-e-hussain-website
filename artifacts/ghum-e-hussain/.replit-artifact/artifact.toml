@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Ghum E Hussain A.S"
+version = "1.0.0"
+id = "artifacts/ghum-e-hussain"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25975
+
+[services.development]
+run = "pnpm --filter @workspace/ghum-e-hussain run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ghum-e-hussain", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ghum-e-hussain/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25975"
+BASE_PATH = "/"
